@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* PowerTreino Design System - Black & Yellow Theme */
+    --background: 0 0% 7%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 45 100% 50%;
+    --primary-foreground: 0 0% 7%;
+
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 25%;
+    --muted-foreground: 0 0% 66%;
+
+    --accent: 45 100% 50%;
+    --accent-foreground: 0 0% 7%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 45 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* PowerTreino Custom Tokens */
+    --power-yellow: 45 100% 50%;
+    --power-yellow-glow: 45 100% 70%;
+    --power-black: 0 0% 7%;
+    --power-black-card: 0 0% 10%;
+    --power-gray: 0 0% 66%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--power-yellow)) 0%, hsl(45 100% 60%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(var(--power-black-card)) 0%, hsl(0 0% 8%) 100%);
+    
+    /* Shadows & Effects */
+    --shadow-yellow-glow: 0 0 40px hsl(var(--power-yellow) / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
